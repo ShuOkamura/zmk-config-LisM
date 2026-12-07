@@ -11,7 +11,7 @@ layers:
   - I
   - O
   - P
-  - {t: A, h: LCTRL}
+  - A
   - S
   - D
   - {t: F, h: LSHIFT}
@@ -31,7 +31,7 @@ layers:
   - '&mkp MB1'
   - '&mkp MB2'
   - {t: /, h: Number Layer}
-  - {t: Sft+CAPS, h: LCTRL}
+  - {t: Sft+CAPS, h: (LCTRL)}
   - LALT
   - TAB
   - Sft+Gui+4
